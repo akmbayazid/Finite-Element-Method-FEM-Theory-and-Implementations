@@ -1,0 +1,33 @@
+500->  poisson - 0.0017
+	laplace - 0.0112
+	HelmHoltz - 0.0094
+
+1000->  poisson - 0.0011
+	laplace - 0.0076
+	HelmHoltz - 0.0044
+
+
+1500->  poisson - 0.0007
+	laplace - 0.0052
+	HelmHoltz - 0.00292
+
+
+ 2000->  poisson - 0.0006
+	laplace - 0.0045
+	HelmHoltz - 0.0023
+
+ 2500->  poisson - 0.00058
+	laplace - 0.0036
+	HelmHoltz - 0.0017
+
+ 3000->  poisson - 0.00054
+	laplace - 0.00312
+	HelmHoltz - 0.0015
+
+ 3500->  poisson - 0.0004
+	laplace - 0.003
+	HelmHoltz - 0.0013
+
+ 4000->  poisson - 0.00036
+	laplace - 0.0028
+	HelmHoltz - 0.0012
